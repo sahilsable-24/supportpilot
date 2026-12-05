@@ -20,5 +20,5 @@ out/
 *.pem
 .DS_Store
 
-project.md 
-roadmap.md
+project.md/ 
+roadmap.md/
