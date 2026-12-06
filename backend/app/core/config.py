@@ -6,6 +6,7 @@ class Settings(BaseSettings):
 
     app_name: str = "SupportPilot"
     environment: str = "dev"
+    database_url: str
 
 
 settings = Settings()
